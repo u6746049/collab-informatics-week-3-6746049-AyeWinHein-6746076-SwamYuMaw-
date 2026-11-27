@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <clinic>
     <patient id="P-101" status="critical">
@@ -10,7 +11,7 @@
     <patient id="P-102" status="stable">
         <name>Michael Johnson</name>
         <ward>Ward B</ward>
-        <condition>Diabetes &amp; Hypertension</condition>
+        <condition>Diabetes & Hypertension</condition>
         <observation code="BP" unit="mmHg">120/80</observation>
     </patient>
 </clinic>
