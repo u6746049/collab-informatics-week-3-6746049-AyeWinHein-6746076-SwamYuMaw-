@@ -11,7 +11,7 @@
     <patient id="P-102" status="stable">
         <name>Michael Johnson</name>
         <ward>Ward B</ward>
-        <condition>Diabetes & Hypertension</condition>
+        <condition>Diabetes &amp; Hypertension</condition>
         <observation code="BP" unit="mmHg">120/80</observation>
     </patient>
 </clinic>
