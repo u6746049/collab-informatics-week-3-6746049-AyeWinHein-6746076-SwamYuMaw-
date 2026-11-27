@@ -1,6 +1,7 @@
 
 <?xml version="1.0" encoding="UTF-8"?>
 <clinic>
+
     <patient id="P-101" status="critical">
         <name>Amina Noor</name>
         <ward>Emergency</ward>
@@ -14,5 +15,5 @@
         <condition>Diabetes &amp; Hypertension</condition>
         <observation code="BP" unit="mmHg">120/80</observation>
     </patient>
-</clinic>
 
+</clinic>
