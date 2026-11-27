@@ -55,7 +55,7 @@ function renderPatients() {
     patients.forEach((patient) => {
         const status = patient.getAttribute("status");
 
-        // TODO 6: Filter patients by status
+        // TODO 6: Filter by status
         if (filter.value !== "all" && status !== filter.value) {
             return;
         }
@@ -66,7 +66,7 @@ function renderPatients() {
 
         const name = document.createElement("h3");
 
-        // TODO 7: Display patient name safely
+        // TODO 7: Display name safely
         name.textContent =
             patient.querySelector("name").textContent;
 
